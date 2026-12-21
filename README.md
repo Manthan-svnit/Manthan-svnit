@@ -139,7 +139,7 @@
 
 - 🥉 **Hackathon Winner (3rd Prize)** — built **PowerMind**, an AI financial data assistant using LlamaIndex, FAISS and Groq
 - 🚀 **Hackathon Participant** — Daiict *Hackout*, Odoo X GCET, Hack The Tank (SVNIT)
-- ⚔️ **Competitive Programming** — active on Codeforces and LeetCode, 100+ problems solved
+- ⚔️ **Competitive Programming** — active on Codeforces and LeetCode.
 - 🏛️ **Guild roles at NIT Surat**
   - **GDG** — Junior Developer (Oct 2025 – Present)
   - **ACM** — Executive, organizing tech events (Sept 2025 – Present)
