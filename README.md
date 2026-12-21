@@ -13,7 +13,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a2e,100:e94560&height=14&section=header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=08D9D6&center=true&vCenter=true&width=800&lines=B.Tech+%2B+M.Tech+in+AI+%40+NIT+Surat+🎓;Full-Stack+%7C+Generative+AI+%7C+RAG+Apps+🤖;Hackathon+Winner+🏆+%7C+Competitive+Programmer+⚔️"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=08D9D6&center=true&vCenter=true&width=800&height=40&lines=B.Tech+%2B+M.Tech+in+AI+at+NIT+Surat;Full-Stack+%7C+Generative+AI+%7C+RAG+Apps;Hackathon+Winner+%7C+Competitive+Programmer"/>
 
 <br/>
 
@@ -36,7 +36,7 @@
 | **DEGREE** | B.Tech + M.Tech in Artificial Intelligence |
 | **GUILDS** | GDG · ACM · CEV (NIT Surat) |
 | **CURRENT QUEST** | Building production-ready RAG & AI apps |
-| **PROBLEMS SOLVED** | 100+ (LeetCode, Codeforces & more) |
+| **PROBLEMS SOLVED** | 200+ (LeetCode, Codeforces & more) |
 | **BEST LOOT** | 🥉 3rd Prize — Hackathon (PowerMind) |
 
 </div>
@@ -140,13 +140,12 @@
 - 🥉 **Hackathon Winner (3rd Prize)** — built **PowerMind**, an AI financial data assistant using LlamaIndex, FAISS and Groq
 - 🚀 **Hackathon Participant** — Daiict *Hackout*, Odoo X GCET, Hack The Tank (SVNIT)
 - ⚔️ **Competitive Programming** — active on Codeforces and LeetCode.
-- 🏛️ **Guild roles at NIT Surat**
-  - **GDG** — Junior Developer (Oct 2025 – Present)
-  - **ACM** — Executive, organizing tech events (Sept 2025 – Present)
-  - **CEV** — Executive, organizing tech bootcamps (Aug 2025 – Present)
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=gruvbox&no-frame=true&row=1&column=7&margin-w=8"/>
+<img src="https://img.shields.io/badge/🥉_HACKATHON-3RD_PRIZE-ffd700?style=for-the-badge&labelColor=1a1a2e"/>
+<img src="https://img.shields.io/badge/⚔️_PROBLEMS_SOLVED-200%2B-e94560?style=for-the-badge&labelColor=1a1a2e"/>
+<img src="https://img.shields.io/badge/🚀_HACKATHONS-4_PLAYED-08d9d6?style=for-the-badge&labelColor=1a1a2e"/>
+<br/>
 </div>
 
 ## 📊 PLAYER STATS
@@ -173,7 +172,7 @@
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manthan-svnit/Manthan-svnit/output/pacman-contribution-graph-dark.svg"/>
   <img src="https://raw.githubusercontent.com/Manthan-svnit/Manthan-svnit/output/pacman-contribution-graph.svg"/>
 </picture>
 </div>
@@ -188,11 +187,11 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PLAYERS+VISITED&color=e94560&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=Manthan-svnit&label=PLAYERS+VISITED&color=e94560&style=for-the-badge"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=1500&color=E94560&center=true&width=600&lines=THANKS+FOR+PLAYING!;KEEP+LEARNING+•+KEEP+BUILDING"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2000&pause=800&color=E94560&center=true&vCenter=true&width=700&height=50&lines=THANKS+FOR+PLAYING;KEEP+LEARNING;KEEP+BUILDING"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:e94560,100:1a1a2e&height=14&section=footer"/>
 
