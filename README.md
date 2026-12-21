@@ -19,7 +19,7 @@
 
 <a href="https://md-portfolio-mocha.vercel.app"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-e94560?style=for-the-badge&labelColor=1a1a2e"/></a>
 <a href="https://md-portfolio-mocha.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/📄_RESUME-ffd700?style=for-the-badge&labelColor=1a1a2e&logoColor=black"/></a>
-<a href="https://linkedin.com/in/LINKEDIN_ID"><img src="https://img.shields.io/badge/LINKEDIN-08d9d6?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=1a1a2e"/></a>
+<a href="https://www.linkedin.com/in/manthan-dhangar-243632315/"><img src="https://img.shields.io/badge/LINKEDIN-08d9d6?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=1a1a2e"/></a>
 <a href="mailto:manthanmd21@gmail.com"><img src="https://img.shields.io/badge/GMAIL-9b5de5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
 
 </div>
@@ -161,10 +161,10 @@
 ## ⚔️ BOSS BATTLES (Competitive Programming)
 
 <div align="center">
-<a href="https://leetcode.com/u/LEETCODE_USERNAME">
+<a href="https://leetcode.com/u/Manthan_2106/">
   <img height="180" src="https://leetcard.jacoblin.cool/Manthan_2106?theme=dark&font=Fira%20Code&ext=heatmap"/>
 </a>
-<a href="https://codeforces.com/profile/CODEFORCES_HANDLE">
+<a href="https://codeforces.com/profile/manthanmd21">
   <img height="180" src="https://codeforces-readme-stats.vercel.app/api/card?username=CODEFORCES_HANDLE&theme=dark"/>
 </a>
 </div>
@@ -182,7 +182,7 @@
 
 ### 💾 CONTINUE? — PRESS START TO CONTACT
 
-<a href="https://linkedin.com/in/LINKEDIN_ID"><img src="https://img.shields.io/badge/▶_LINKEDIN-e94560?style=for-the-badge&logo=linkedin"/></a>
+<a href="https://www.linkedin.com/in/manthan-dhangar-243632315/"><img src="https://img.shields.io/badge/▶_LINKEDIN-e94560?style=for-the-badge&logo=linkedin"/></a>
 <a href="mailto:manthanmd21@gmail.com"><img src="https://img.shields.io/badge/▶_EMAIL-ffd700?style=for-the-badge&logo=gmail&logoColor=black"/></a>
 <a href="https://md-portfolio-mocha.vercel.app"><img src="https://img.shields.io/badge/▶_PORTFOLIO-08d9d6?style=for-the-badge&logoColor=black"/></a>
 
