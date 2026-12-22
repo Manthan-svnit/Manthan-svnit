@@ -150,11 +150,18 @@
 
 ## 📊 PLAYER STATS
 
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Manthan-svnit&show_icons=true&theme=gruvbox&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manthan-svnit&layout=compact&theme=gruvbox&hide_border=true"/>
+<!-- <div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Manthan-svnit&show_icons=true&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=1800"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manthan-svnit&layout=compact&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
 <br/>
-<img src="https://streak-stats.demolab.com?user=Manthan-svnit&theme=gruvbox&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Manthan-svnit&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
+</div> -->
+
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Manthan-svnit&show_icons=true&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manthan-svnit&layout=compact&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
+<br/>
+<img src="https://streak-stats.demolab.com?user=Manthan-svnit&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
 </div>
 
 ## ⚔️ BOSS BATTLES (Competitive Programming)
@@ -164,7 +171,7 @@
   <img height="180" src="https://leetcard.jacoblin.cool/Manthan_2106?theme=dark&font=Fira%20Code&ext=heatmap"/>
 </a>
 <a href="https://codeforces.com/profile/manthanmd21">
-  <img height="180" src="https://codeforces-readme-stats.vercel.app/api/card?username=CODEFORCES_HANDLE&theme=dark"/>
+  <img height="180" src="https://codeforces-readme-stats.vercel.app/api/card?username=manthanmd21&theme=dark"/>
 </a>
 </div>
 
