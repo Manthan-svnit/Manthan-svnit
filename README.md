@@ -158,9 +158,9 @@
 </div> -->
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Manthan-svnit&show_icons=true&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
+<!-- <img height="170" src="https://github-readme-stats.vercel.app/api?username=Manthan-svnit&show_icons=true&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manthan-svnit&layout=compact&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
-<br/>
+<br/> -->
 <img src="https://streak-stats.demolab.com?user=Manthan-svnit&theme=gruvbox&hide_border=true&cache_seconds=1800"/>
 </div>
 
