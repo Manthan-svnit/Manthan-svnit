@@ -35,7 +35,7 @@
 | **ACADEMY** | National Institute of Technology, Surat (2024 – Present) |
 | **DEGREE** | B.Tech + M.Tech in Artificial Intelligence |
 | **GUILDS** | GDG · ACM · CEV (NIT Surat) |
-| **CURRENT QUEST** | Building production-ready RAG & AI apps |
+| **CURRENT QUEST** | Building Production Ready Complete Ecommerce Web|
 | **PROBLEMS SOLVED** | 200+ (LeetCode, Codeforces & more) |
 | **BEST LOOT** | 🥉 3rd Prize — Hackathon (PowerMind) |
 
